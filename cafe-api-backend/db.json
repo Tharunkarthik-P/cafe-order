@@ -1,0 +1,164 @@
+{
+  "tables": [
+    {
+      "id": "1",
+      "name": "Table 01",
+      "status": "available"
+    },
+    {
+      "id": "2",
+      "name": "Table 02",
+      "status": "available"
+    },
+    {
+      "id": "3",
+      "name": "Table 03",
+      "status": "occupied"
+    },
+    {
+      "id": "4",
+      "name": "Table 04",
+      "status": "available"
+    },
+    {
+      "id": "5",
+      "name": "Table 05",
+      "status": "available"
+    },
+    {
+      "id": "6",
+      "name": "Table 06",
+      "status": "occupied"
+    },
+    {
+      "id": "7",
+      "name": "Table 07",
+      "status": "occupied"
+    },
+    {
+      "id": "8",
+      "name": "Table 08",
+      "status": "occupied"
+    }
+  ],
+  "foodItems": [
+    {
+      "id": "1",
+      "name": "Espresso",
+      "category": "Coffee",
+      "price": 2.5,
+      "description": "Rich and bold espresso shot"
+    },
+    {
+      "id": "2",
+      "name": "Cappuccino",
+      "category": "Coffee",
+      "price": 3.5,
+      "description": "Espresso with steamed milk and foam"
+    },
+    {
+      "id": "3",
+      "name": "Latte",
+      "category": "Coffee",
+      "price": 4,
+      "description": "Espresso with steamed milk"
+    },
+    {
+      "id": "4",
+      "name": "Croissant",
+      "category": "Pastry",
+      "price": 2.75,
+      "description": "Buttery, flaky pastry"
+    },
+    {
+      "id": "5",
+      "name": "Blueberry Muffin",
+      "category": "Pastry",
+      "price": 3.25,
+      "description": "Fresh blueberry muffin"
+    },
+    {
+      "id": "6",
+      "name": "Caesar Salad",
+      "category": "Salad",
+      "price": 8.5,
+      "description": "Romaine lettuce with Caesar dressing"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "tableId": 2,
+      "items": [
+        {
+          "id": 1,
+          "foodItemId": 1,
+          "foodItemName": "Espresso",
+          "quantity": 2,
+          "price": 2.5,
+          "status": "served"
+        },
+        {
+          "id": 2,
+          "foodItemId": 4,
+          "foodItemName": "Croissant",
+          "quantity": 1,
+          "price": 2.75,
+          "status": "ordered"
+        }
+      ],
+      "status": "active",
+      "createdAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "tableId": 4,
+      "items": [
+        {
+          "id": 3,
+          "foodItemId": 2,
+          "foodItemName": "Cappuccino",
+          "quantity": 1,
+          "price": 3.5,
+          "status": "served"
+        },
+        {
+          "id": 4,
+          "foodItemId": 7,
+          "foodItemName": "Club Sandwich",
+          "quantity": 1,
+          "price": 9.75,
+          "status": "served"
+        }
+      ],
+      "status": "completed",
+      "createdAt": "2024-01-15T09:15:00Z"
+    }
+  ],
+  "bills": [
+    {
+      "id": "1",
+      "orderId": 2,
+      "customerName": "John Doe",
+      "customerPhone": "+1234567890",
+      "items": [
+        {
+          "foodItemName": "Cappuccino",
+          "quantity": 1,
+          "price": 3.5,
+          "total": 3.5
+        },
+        {
+          "foodItemName": "Club Sandwich",
+          "quantity": 1,
+          "price": 9.75,
+          "total": 9.75
+        }
+      ],
+      "subtotal": 13.25,
+      "tax": 1.33,
+      "total": 14.58,
+      "createdAt": "2024-01-15T10:45:00Z"
+    }
+  ]
+}
